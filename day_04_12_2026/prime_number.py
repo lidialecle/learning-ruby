@@ -1,11 +1,10 @@
-
 import sys
 
 # Allow conversion of very large integers to strings
 sys.set_int_max_str_digits(0)
 
 base = 520541700
-exponent = 1311072
+exponent = 131072
 
 print("Calculating...")
 
